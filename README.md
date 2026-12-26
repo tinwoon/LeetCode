@@ -53,6 +53,7 @@ Algorithm Study for LeetCode
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/tinwoon/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0172-factorial-trailing-zeroes](https://github.com/tinwoon/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0877-stone-game](https://github.com/tinwoon/LeetCode/tree/main/0877-stone-game/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/tinwoon/LeetCode/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -162,10 +163,12 @@ Algorithm Study for LeetCode
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/tinwoon/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/tinwoon/LeetCode/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/tinwoon/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/tinwoon/LeetCode/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
